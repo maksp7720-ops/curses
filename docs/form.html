@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить задачу</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="form.html">Добавить</a>
+        <a href="stats.html">Статистика</a>
+        <a href="about.html">О проекте</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Добавить новую задачу</h1>
+
+    <form id="taskForm">
+        <label>Название задачи:</label>
+        <input type="text" id="title">
+
+        <label>Приоритет:</label>
+        <select id="priority">
+            <option value="">Выберите приоритет</option>
+            <option value="Высокий">Высокий</option>
+            <option value="Средний">Средний</option>
+            <option value="Низкий">Низкий</option>
+        </select>
+
+        <label>Дата выполнения:</label>
+        <input type="date" id="dueDate">
+
+        <button type="submit" class="btn primary">Сохранить</button>
+        <a href="index.html" class="btn secondary">Отмена</a>
+    </form>
+</main>
+
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
